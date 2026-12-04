@@ -1,0 +1,18 @@
+field,description
+application_id,Unique synthetic application key
+application_date,Date the application was submitted
+loan_id,Synthetic funded loan key; 0 means not funded
+applicant_income_usd,Annual applicant income in USD
+debt_to_income_ratio,Debt-to-income ratio from 0 to 1
+credit_score,Synthetic credit score
+employment_length,Applicant employment tenure category
+credit_utilization,Credit utilization from 0 to 1
+risk_grade,Synthetic risk band from A (lower risk) to F (higher risk)
+loan_purpose,Requested use of the loan
+loan_term_months,Loan term in months
+requested_amount_usd,Amount requested in USD
+interest_rate,Annual interest rate as a decimal
+application_status,"Rejected, Approved - not funded, Current, Default, or Fully paid"
+funded_amount_usd,Funded principal in USD; 0 when not funded
+recovered_amount_usd,Illustrative recovery amount for defaulted accounts
+outstanding_balance_usd,Illustrative remaining balance in USD
